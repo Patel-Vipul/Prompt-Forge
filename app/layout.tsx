@@ -6,6 +6,15 @@ import QueryProvider from "@/components/providers/query-provider";
 import { Toaster } from "@/components/ui/toast";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 
+import { Suspense } from "react";
+import {
+  ClerkProvider,
+  Show,
+  SignInButton,
+  SignUpButton,
+  UserButton,
+} from "@clerk/nextjs";
+
 const robotoSlab = Roboto_Slab({
   subsets: ["latin"],
   variable: "--font-serif",
@@ -39,15 +48,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         robotoSlab.variable,
       )}>
       <body className="min-h-full flex flex-col">
-        <QueryProvider>
-          <ThemeProvider
-            attribute="class"
-            defaultTheme="dark"
-            enableSystem
-            disableTransitionOnChange>
-            {children}
-          </ThemeProvider>
-        </QueryProvider>
+        <ClerkProvider>
+          <QueryProvider>
+            <ThemeProvider
+              attribute="class"
+              defaultTheme="dark"
+              enableSystem
+              disableTransitionOnChange>
+              {children}
+            </ThemeProvider>
+          </QueryProvider>
+        </ClerkProvider>
       </body>
     </html>
   );
