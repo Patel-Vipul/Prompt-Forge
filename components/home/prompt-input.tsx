@@ -13,16 +13,25 @@ import {
   InputGroupTextarea,
 } from "@/components/ui/input-group";
 import { Spinner } from "@/components/ui/spinner";
-import { getRandomPromptTemplate,promptTemplateCategories,PromptTemplateCategory } from "./prompt-template";
 
+
+import { useCreateProject } from "@/features/projects/hooks/projects";
+import { getRandomPromptTemplate, promptTemplateCategories } from "./prompt-template";
 
 export function PromptInput() {
   const [prompt, setPrompt] = useState("");
   const router = useRouter();
- const isPending = false;
+  const { mutate: createProject, isPending } = useCreateProject();
 
   function handleSubmit() {
-   
+    createProject(prompt, {
+      onSuccess: (project) => {
+        router.push(`/projects/${project.id}`);
+      },
+      onError: (error) => {
+        toast.error(error.message);
+      }
+    })
   }
 
   /**
@@ -63,7 +72,7 @@ export function PromptInput() {
           className="w-full justify-between border-t border-border/50 px-3 py-2"
         >
           <Button variant="outline" size="sm" className="rounded-full">
-            <InputGroupText>pf 01</InputGroupText>
+            <InputGroupText>chai0 Max</InputGroupText>
             <ChevronDown className="size-3 opacity-60" />
           </Button>
           <InputGroupButton
