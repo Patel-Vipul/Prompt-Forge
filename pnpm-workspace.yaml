@@ -1,7 +1,7 @@
 allowBuilds:
-  '@prisma/engines': set this to true or false
-  esbuild: set this to true or false
-  prisma: set this to true or false
-  protobufjs: set this to true or false
+  '@prisma/engines': false
+  esbuild: false
+  prisma: false
+  protobufjs: false
   sharp: false
   unrs-resolver: false
