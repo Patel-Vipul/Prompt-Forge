@@ -1,4 +1,4 @@
-import { Fragment } from "@/lib/generated/prisma/client";
+import type { Fragment } from "@/lib/generated/prisma/client";
 
 export type ProjectFragment = Fragment & {
     files: Record<string, string>;
@@ -8,7 +8,7 @@ export function parseFragmentFiles(files: Fragment["files"]): Record<string, str
     if (!files || typeof files !== "object" || Array.isArray(files)) {
       return {};
     }
-  
+
     return files as Record<string, string>;
   }
-  
+

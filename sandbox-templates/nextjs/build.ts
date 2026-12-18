@@ -8,5 +8,5 @@ Template.build(nextJSTemplate, "prompt-forge", {
   memoryMB: 4096,
   onBuildLogs: defaultBuildLogger(),
   apiKey:
-    process.env.E2B_API_KEY ?? "e2b_c54d4249049a487e7179a085281910297a5590ae",
+    process.env.E2B_API_KEY,
 });

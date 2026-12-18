@@ -26,7 +26,14 @@ export const createProject = async (value: string) => {
                         role: MessageRole.USER,
                         type: MessageType.RESULT,
                     }
-                }
+                },
+            },
+            include: {
+                messages: {
+                    where: { role: MessageRole.USER },
+                    orderBy: { createdAt: "asc" },
+                    take: 1,
+                },
             }
         });
 
@@ -34,7 +41,8 @@ export const createProject = async (value: string) => {
         name:"code-agent/run",
         data:{
             value,
-            projectId:project.id
+            projectId:project.id,
+            messageId: project.messages[0]?.id,
         }
        })
 

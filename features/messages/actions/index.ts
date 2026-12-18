@@ -33,6 +33,7 @@ export async function createMessage(value: string, projectId: string) {
     data: {
       value,
       projectId,
+      messageId: newMessage.id,
     },
   });
 

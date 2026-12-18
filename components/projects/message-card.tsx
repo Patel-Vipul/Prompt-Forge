@@ -10,11 +10,8 @@ import { cn } from "@/lib/utils";
 import { format } from "date-fns";
 import { ChevronRightIcon, Code2Icon } from "lucide-react";
 import Logo from "@/components/brand/logo";
-import {
-  Fragment,
-  MessageRole,
-  MessageType,
-} from "@/lib/generated/prisma/client";
+import { MessageRole, MessageType } from "@/lib/generated/prisma/enums";
+import { Fragment } from "@/lib/generated/prisma/client";
 
 /**
  * Clickable card representing a generated fragment inside an assistant message.

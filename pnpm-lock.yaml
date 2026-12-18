@@ -171,6 +171,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  '@inngest/agent-kit@0.13.2': 6c44d5b6f22b2bd31e36521e10340d1d79c86d2a6d189cc6af070817ee1f5fb9
+
 importers:
 
   .:
@@ -186,7 +189,7 @@ importers:
         version: 2.9.1
       '@inngest/agent-kit':
         specifier: ^0.13.2
-        version: 0.13.2(inngest@4.28.0(@opentelemetry/core@3.1.2(@opentelemetry/api@1.9.1))(express@5.3.0(supports-color@2.0.0))(hono@4.13.27)(next@16.5.1(@babel/core@7.29.19(supports-color@2.0.0))(@opentelemetry/api@1.9.1)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@2.0.0)(typescript@5.9.3)(zod@4.6.7))(supports-color@2.0.0)(zod@4.6.7)
+        version: 0.13.2(patch_hash=6c44d5b6f22b2bd31e36521e10340d1d79c86d2a6d189cc6af070817ee1f5fb9)(inngest@4.28.0(@opentelemetry/core@3.1.2(@opentelemetry/api@1.9.1))(express@5.3.0(supports-color@2.0.0))(hono@4.13.27)(next@16.5.1(@babel/core@7.29.19(supports-color@2.0.0))(@opentelemetry/api@1.9.1)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@2.0.0)(typescript@5.9.3)(zod@4.6.7))(supports-color@2.0.0)(zod@4.6.7)
       '@prisma/adapter-pg':
         specifier: ^7.10.1
         version: 7.10.1
@@ -6567,7 +6570,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.6':
     optional: true
 
-  '@inngest/agent-kit@0.13.2(inngest@4.28.0(@opentelemetry/core@3.1.2(@opentelemetry/api@1.9.1))(express@5.3.0(supports-color@2.0.0))(hono@4.13.27)(next@16.5.1(@babel/core@7.29.19(supports-color@2.0.0))(@opentelemetry/api@1.9.1)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@2.0.0)(typescript@5.9.3)(zod@4.6.7))(supports-color@2.0.0)(zod@4.6.7)':
+  '@inngest/agent-kit@0.13.2(patch_hash=6c44d5b6f22b2bd31e36521e10340d1d79c86d2a6d189cc6af070817ee1f5fb9)(inngest@4.28.0(@opentelemetry/core@3.1.2(@opentelemetry/api@1.9.1))(express@5.3.0(supports-color@2.0.0))(hono@4.13.27)(next@16.5.1(@babel/core@7.29.19(supports-color@2.0.0))(@opentelemetry/api@1.9.1)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@2.0.0)(typescript@5.9.3)(zod@4.6.7))(supports-color@2.0.0)(zod@4.6.7)':
     dependencies:
       '@dmitryrechkin/json-schema-to-zod': 1.0.1
       '@inngest/ai': 0.1.6
