@@ -1,3 +1,5 @@
+"use server"
+
 import { getCurrentUser } from "@/features/auth/actions";
 import { inngest } from "@/features/inngest/client";
 import { MessageRole, MessageType } from "@/lib/generated/prisma/enums";
