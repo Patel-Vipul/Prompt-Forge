@@ -15,7 +15,7 @@ export async function prefetchedMessages(queryClient:QueryClient, projectId : st
     })
 }
 
-export async function useGetMessages(projectId:string) {
+export function useGetMessages(projectId:string) {
     return useQuery({
         queryKey : ["messages", projectId],
         queryFn : () => getMessages(projectId),
@@ -27,7 +27,7 @@ export async function useGetMessages(projectId:string) {
     })
 }
 
-export async function useCreateMessage(projectId:string) {
+export function useCreateMessage(projectId:string) {
     const queryClient = useQueryClient()
 
     return useMutation({
